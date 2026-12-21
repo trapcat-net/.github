@@ -16,7 +16,7 @@ Most tools block an **IP address**. A banned user changes IP, turns on a VPN, an
 **Trapcat recognizes the person behind the IP.** It combines network signals (TCP/IP fingerprint, ASN, VPN and datacenter ranges) with service signals into one risk score, then flags or blocks.
 
 - 🏠 **Self-hosted:** one Go binary on your own server. No account, no cloud, your data stays with you.
-- 🎮 **Any service:** game servers (open.mp, FiveM, Minecraft), websites, APIs, SSH.
+- 🎮 **Any service:** multiplayer game platforms and clients, websites, APIs, cloud services, SSH.
 - 🛡️ **Network level:** blocks with nftables before traffic reaches your service.
 
 ### 📦 Repositories
